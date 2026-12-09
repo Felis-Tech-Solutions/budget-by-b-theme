@@ -16,16 +16,15 @@
       "blocks": {
         "announcement_c87MEj": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
-            "text": "LET OP!! Wij zijn op vakantie, je kan gewoon bestellen. Alle bestellingen worden vanaf 17-08-2026 weer verwerkt en verzonden.",
+            "text": "LET OP!! Wij zijn hebben even een weekje vrij, je kan gewoon bestellen. Alle bestellingen worden vanaf 19-12-2026 weer verwerkt en verzonden.",
             "link": ""
           }
         },
         "announcement_8iWxLi": {
           "type": "announcement",
           "settings": {
-            "text": "Bij een bestelling boven de €75,00 GRATIS verzenden binnen Nederland. De bestellingen worden binnen 5 werkdagen verzonden.",
+            "text": "Bij een bestelling boven de €75,00 GRATIS verzenden binnen Nederland. De bestellingen worden binnen 5 tot 7 werkdagen verzonden.",
             "link": ""
           }
         }
